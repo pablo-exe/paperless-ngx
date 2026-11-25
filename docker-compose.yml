@@ -41,7 +41,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.homelab
-    image: paperless-local:v3.5.0-folders-20261117
+    image: paperless-local:v3.5.1-folders-20261125
     restart: unless-stopped
     depends_on:
       - db
